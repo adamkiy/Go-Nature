@@ -1,7 +1,7 @@
 https://github.com/skyboak/GoNature_Client.git client-side
 
 
-https://github.com/skyboak/GoNature_Client.git server-side
+https://github.com/skyboak/GoNature_Server.git server-side
 
 
 # GoNature Park Management System
